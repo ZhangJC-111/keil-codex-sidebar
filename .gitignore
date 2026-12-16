@@ -1,0 +1,15 @@
+*.exe
+*.bak
+*.tmp
+*.log
+*.zip
+*.pdb
+*.uvproj*
+*.uvopt*
+*.uvgui*
+.codex/
+.vs/
+.env*
+Objects/
+Listings/
+!dist/KeilCodexSidebar-Windows.zip
